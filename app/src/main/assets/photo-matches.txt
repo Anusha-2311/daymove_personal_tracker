@@ -1,0 +1,124 @@
+ASC031|sandwich
+ASC376|pizza|neapolitan pizza|new york style pizza|chicago style pizza|st louis style pizza|california style pizza|new haven style pizza|detroit style pizza|quad city style pizza
+ASC061|omelette
+ASC088|minestrone
+ASC094|cucumber soup
+ASC098|aloo paratha
+ASC124|chitranna
+ASC129|fried rice
+ASC134|chow mein
+ASC140|lasagne
+ASC162|chana masala
+ASC171|aloo gobi
+ASC211|baked potato
+ASC215|palak paneer
+ASC273|raita
+ASC282|kheer|rice pudding
+ASC335|barfi
+ASC339|kaju katli
+ASC381|paneer tikka
+ASC397|tart
+ASC418|apple cake
+BFP039|upma
+BFP072|pea soup
+BFP144|khichdi
+BFP164|chinese noodles
+BFP300|potato salad
+BFP346|ice cream
+BFP431|samosa
+BFP470|cheese sandwich
+BFP502|almond biscuit
+OSR024|shrikhand
+OSR025|rabri
+OSR099|sabudana khichadi
+OSR105|puttu
+168878|white rice|rice
+BFP148|dosa
+ASC096|chapati
+171284|curd
+173424|boiled egg
+167519|waffle
+167555|pretzel
+167635|frybread
+167664|tamale
+167676|kung pao chicken
+167677|lo mein
+167679|orange chicken
+167935|pan dulce
+168069|tripe soup
+168077|fried shrimp
+168079|chicken nugget
+168082|sweet and sour pork
+168087|sesame chicken
+168555|mashed potato
+168604|tahini
+168928|spaghetti
+169011|mozzarella sticks
+169019|chicken fingers
+169034|quesadilla
+169601|apple crisp
+169687|rice krispies treats
+169854|enchilada
+170282|coconut bar
+170320|cheeseburger
+170336|nachos
+170392|kimchi
+170492|corn pudding
+170498|potatoes o brien
+170689|taco
+170717|hamburger
+170734|burrito
+170787|breakfast burrito
+170791|roast beef sandwich
+171475|fried chicken|crispy fried chicken
+171576|corn chowder
+171620|bratwurst
+171867|marie biscuit
+171891|espresso
+172035|french toast
+172075|parfait
+172092|potpie|pot pie
+172097|chili con carne
+172455|falafel
+172470|peanut butter
+172684|rye bread
+172696|boston cream pie
+172704|pound cake
+172711|cheesecake
+172727|peanut butter cookie
+172758|doughnut
+172969|scrapple
+173158|protein bar
+173325|macaroni and cheese
+173868|lebanon bologna
+173877|kielbasa
+174289|hummus
+174556|clam chowder
+174573|mortadella
+174575|pepperoni
+174616|breakfast sausage
+174941|shortcake
+174981|rusk
+175032|strudel
+175049|bagel
+169975|head cabbage
+170379|broccoli
+169986|cauliflower
+169291|zucchini
+169298|spaghetti squash
+168472|acorn squash
+169295|butternut squash
+168409|cucumber
+169205|artichoke
+170108|bell pepper
+169251|mushroom
+171688|granny smith
+167762|strawberry
+169097|orange
+167746|lemon
+173021|fig
+169124|pineapple
+173944|banana
+174687|jackfruit
+171725|custard apple
+169134|pomegranate

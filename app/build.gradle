@@ -1,0 +1,60 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+// Keep model parts out of the APK. Package one verified, memory-mappable asset.
+def modelParts = ['00', '01', '02', '03'].collect { file("models/food.tflite.part${it}") }
+def modelAssets = layout.buildDirectory.dir('generated/foodModel/assets')
+def modelFile = modelAssets.map { it.file('food.tflite') }
+def expectedHash = '03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650'
+def prepareFoodModel = tasks.register('prepareFoodModel') {
+    inputs.files(modelParts).withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.property('sha256', expectedHash)
+    outputs.file(modelFile)
+    doLast {
+        def output = modelFile.get().asFile
+        output.parentFile.mkdirs()
+        def hash = java.security.MessageDigest.getInstance('SHA-256')
+        output.withOutputStream { stream ->
+            def checked = new java.security.DigestOutputStream(stream, hash)
+            modelParts.each { part ->
+                part.withInputStream { input -> input.transferTo(checked) }
+            }
+        }
+        if (hash.digest().encodeHex().toString() != expectedHash) {
+            output.delete()
+            throw new GradleException('Food model checksum mismatch. Restore app/models from Git.')
+        }
+    }
+}
+
+tasks.matching { it.name == 'preBuild' }.configureEach { dependsOn(prepareFoodModel) }
+
+android {
+    sourceSets.main.assets.srcDir(modelAssets)
+    namespace 'in.daymove.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'in.daymove.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 5
+        versionName '1.4'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources { noCompress += ['tflite'] }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all {
+            jvmArgs '--add-opens=java.base/java.io=ALL-UNNAMED'
+        }
+    }
+}
+dependencies {
+    implementation 'com.google.ai.edge.litert:litert:1.2.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Daymove" parent="BaseDaymove">
+        <item name="android:navigationBarColor">#FAF9FD</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

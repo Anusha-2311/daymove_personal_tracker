@@ -1,0 +1,12 @@
+<resources>
+    <style name="Daymove" parent="BaseDaymove" />
+    <style name="BaseDaymove" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF9FD</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#6346C8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FAF9FD</item>
+        <item name="android:navigationBarColor">#231E36</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

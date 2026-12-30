@@ -1,0 +1,24 @@
+MoveNet SinglePose Lightning float16, version 4, by Google
+https://tfhub.dev/google/lite-model/movenet/singlepose/lightning/tflite/float16/4
+Google AI Edge LiteRT 1.2.0
+https://github.com/google-ai-edge/LiteRT
+See LiteRT-LICENSE.txt for the Apache License, Version 2.0.
+
+Workout illustrations and plan supplied by the user for personal use.
+Calorie estimates use activity categories from the 2024 Adult Compendium of Physical Activities.
+https://pacompendium.com/conditioning-exercise/
+
+Food recognition uses Google's AIY Food V1 TensorFlow Lite model and English labels.
+https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-food-v1/1
+Apache License, Version 2.0. See LiteRT-LICENSE.txt.
+The second image classifier uses Google's EfficientNet-Lite0 int8 model and associated labels.
+https://storage.googleapis.com/mediapipe-models/image_classifier/efficientnet_lite0/int8/1/efficientnet_lite0.tflite
+SHA-256 bc2ffe19c1118de0c0c2a9088992da5589722656e0fba81421385300a4a34b16
+Apache License, Version 2.0. See LiteRT-LICENSE.txt.
+Both models classify images. Nutrients come from local food records and assumed or confirmed portions.
+
+Indian Nutrient Databank, Anuvaad Solutions, November 2024. Food codes, kcal, protein per 100 g and serving equivalents.
+https://www.anuvaad.org.in/indian-nutrient-databank/
+U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy, April 2018.
+https://fdc.nal.usda.gov/download-datasets/
+For traceability the portion dialog displays an INDB code or a USDA FoodData Central ID.
